@@ -6,3 +6,6 @@ overrides:
   oxfmt>tinypool: 2.1.2
   # Keep the nesting plugin while using the parser's linear-time security fix.
   postcss-nested>postcss-selector-parser: 7.1.6
+  # Both parents require css-what 7. Remove these pins when they accept 8.1.0.
+  css-select@6.0.0>css-what: 8.1.0
+  svgo@4.1.0>css-what: 8.1.0
